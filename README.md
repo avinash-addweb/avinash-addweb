@@ -1,23 +1,29 @@
 <h1 align="center">Hi 👋, I'm Avinash Zala</h1>
-<h3 align="center">Hi there! 👋Experienced software developer with 16 years of expertise in building scalable, secure, and high-performance applications.</h3>
+<h3 align="center">Hi there! 👋 I’m an experienced software developer with over 16 years of expertise in crafting scalable, secure, and high-performance web applications.</h3>
 
-- 🔭 I’m currently working on **Laravel-based applications**
+- 🔭 I’m currently working on **WordPress-based projects with custom plugins, themes, and API integrations**
 
-- 🤝 I’m looking to collaborate on **building and integrating seamless backend solutions.**
+- 🤝 I love collaborating on **projects that involve WordPress development, WooCommerce, custom CMS solutions, and backend integrations.**
 
-- 💬 Ask me about **Laravel, PHP, APIs, and Backend Development**
+- 💬 Ask me about **WordPress, PHP, APIs, WooCommerce, and Laravel**
   
-- 🌱 Currently learning advanced **design patterns and microservices architecture.**
+- 🌱 Currently exploring modern **WordPress workflows, headless WordPress, and microservices architecture.**
   
 - 🧩 Believe in **continuous learning and staying up-to-date with the latest tech trends.**
 
-- 🏆 Enjoy building **high-performance web applications with Laravel.**
+- 🏆 Passionate about **building user-friendly, performance-driven WordPress solutions, with Laravel as a supporting stack where needed.**
+
+- 🧩 Firm believer in **continuous learning and staying updated with the latest tech trends.**
   
-- 🎵 Love working with **music playing in the background—it keeps me in the zone!**
+- 🎵 Code flows **best for me with music playing in the background!**
+  
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=avinash-addweb&label=Profile%20views&color=0e75b6&style=flat" alt="avinash-addweb" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=avinash-addweb&theme=onedark&margin-w=15" alt="avinash-addweb" /></a> </p>
   <p align="left">
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+<img src="https://img.shields.io/badge/WooCommerce-8D7DAE?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+<img src="https://img.shields.io/badge/Elementor-0D9DC1?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/CodeIgniter-EE4323?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
