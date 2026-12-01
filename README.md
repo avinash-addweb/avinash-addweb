@@ -19,7 +19,6 @@
   
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=avinash-addweb&label=Profile%20views&color=0e75b6&style=flat" alt="avinash-addweb" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=avinash-addweb&theme=onedark&margin-w=15" alt="avinash-addweb" /></a> </p>
   <p align="left">
   <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
 <img src="https://img.shields.io/badge/WooCommerce-8D7DAE?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
